@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Reverso · TERMO LAND</title>
+<meta name="description" content="Modo Reverso do TERMO LAND: analise um tabuleiro colorido sem letras e descubra qual palavra foi usada. Jogo de dedução em português brasileiro.">
+<meta name="keywords" content="termo, wordle português, jogo de palavras, TERMO LAND, reverso, dedução">
+<link rel="canonical" href="https://termo.landlabs.com.br/reverso.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://termo.landlabs.com.br/reverso.html">
+<meta property="og:title" content="Reverso · TERMO LAND">
+<meta property="og:description" content="Veja as cores. Deduza a palavra. Modo Reverso.">
+<meta property="og:image" content="https://termo.landlabs.com.br/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TERMO LAND">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reverso · TERMO LAND">
+<meta name="twitter:description" content="Veja as cores. Deduza a palavra.">
+<meta name="twitter:image" content="https://termo.landlabs.com.br/og-image.png">
+
+<meta name="theme-color" content="#06060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Azeret+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" data-screen-label="04 Reverso Header">
+  <div class="header-left">
+    <a href="index.html" class="btn btn-icon" aria-label="Voltar ao menu">←</a>
+  </div>
+  <div class="header-title">REVERSO<span>.</span></div>
+  <div class="header-right">
+    <span class="header-info" id="header-info">Dedução</span>
+    <button class="btn btn-icon" type="button" onclick="TERMO.showTutorial('reverso')" aria-label="Como jogar">?</button>
+  </div>
+</header>
+
+<main class="main-content" data-screen-label="04 Reverso">
+
+  <div class="reverso-hud">
+    <div class="reverso-hud-stat">
+      <div class="reverso-hud-label">Pontos</div>
+      <div class="reverso-hud-value" id="rev-points">0</div>
+    </div>
+    <div class="reverso-lives" id="reverso-lives" aria-label="Vidas restantes"></div>
+    <div class="reverso-hud-stat" style="text-align:right;align-items:flex-end;">
+      <div class="reverso-hud-label">Fase</div>
+      <div class="reverso-hud-value" id="rev-fase">1</div>
+    </div>
+  </div>
+
+  <p class="reverso-hint" id="rev-hint-text">
+    Analise os padrões de cores e clique na palavra secreta!
+  </p>
+
+  <div class="reverso-board" id="reverso-board" aria-label="Tabuleiro de cores"></div>
+
+  <div class="reverso-opts" id="reverso-opts" aria-label="Opções de palavras"></div>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/core.js"></script>
+<script src="js/reverso.js"></script>
+
+</body>
+</html>

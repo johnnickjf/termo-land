@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Blitz · TERMO LAND</title>
+<meta name="description" content="Modo Blitz do TERMO LAND: 60 segundos para começar, acerte palavras em sequência para ganhar tempo e manter combos. Jogo de palavras rápido em português.">
+<meta name="keywords" content="termo, wordle português, jogo de palavras, TERMO LAND, blitz, velocidade">
+<link rel="canonical" href="https://termo.landlabs.com.br/blitz.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://termo.landlabs.com.br/blitz.html">
+<meta property="og:title" content="Blitz · TERMO LAND">
+<meta property="og:description" content="60 segundos. Combos. Recorde no navegador.">
+<meta property="og:image" content="https://termo.landlabs.com.br/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TERMO LAND">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blitz · TERMO LAND">
+<meta name="twitter:description" content="60 segundos. Combos. Recorde.">
+<meta name="twitter:image" content="https://termo.landlabs.com.br/og-image.png">
+
+<meta name="theme-color" content="#06060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Azeret+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" data-screen-label="05 Blitz Header">
+  <div class="header-left">
+    <a href="index.html" class="btn btn-icon" aria-label="Voltar ao menu">←</a>
+  </div>
+  <div class="header-title">BLITZ<span>.</span></div>
+  <div class="header-right">
+    <span class="header-info" id="header-info">⚡ 60s</span>
+    <button class="btn btn-icon" type="button" onclick="TERMO.showTutorial('blitz')" aria-label="Como jogar">?</button>
+  </div>
+</header>
+
+<main class="main-content" data-screen-label="05 Blitz">
+
+  <div class="blitz-hud" role="region" aria-label="Status do Blitz">
+    <div class="blitz-time-wrap">
+      <span class="blitz-time" id="blitz-time">60</span>
+      <span class="blitz-time-suffix">s</span>
+    </div>
+    <div class="blitz-stat">
+      <div class="blitz-stat-label">Pontos</div>
+      <div class="blitz-stat-value" id="blitz-score">0</div>
+    </div>
+    <div class="blitz-stat">
+      <div class="blitz-stat-label">Combo</div>
+      <div class="blitz-stat-value" id="blitz-combo">0</div>
+    </div>
+    <div class="blitz-time-bar-wrap">
+      <div class="blitz-time-bar" id="blitz-time-bar"></div>
+    </div>
+  </div>
+
+  <!-- Bug #2 fix: #blitz-best lives in the DOM, populated by JS -->
+  <div class="blitz-record" id="blitz-best">Recorde: 0</div>
+
+  <div class="grid" id="blitz-grid" aria-label="Tabuleiro de palavras"></div>
+
+  <div class="keyboard" id="keyboard" aria-label="Teclado virtual"></div>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/core.js"></script>
+<script src="js/blitz.js"></script>
+
+</body>
+</html>

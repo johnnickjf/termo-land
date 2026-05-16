@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Dueto · TERMO LAND</title>
+<meta name="description" content="Modo Dueto e Quarteto do TERMO LAND: adivinhe 2 ou 4 palavras simultâneas em português brasileiro, com o mesmo teclado afetando todos os tabuleiros.">
+<meta name="keywords" content="termo, wordle português, jogo de palavras, TERMO LAND, dueto, quarteto">
+<link rel="canonical" href="https://termo.landlabs.com.br/dueto.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://termo.landlabs.com.br/dueto.html">
+<meta property="og:title" content="Dueto · TERMO LAND">
+<meta property="og:description" content="2 ou 4 palavras ao mesmo tempo. Um teclado para todos.">
+<meta property="og:image" content="https://termo.landlabs.com.br/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TERMO LAND">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dueto · TERMO LAND">
+<meta name="twitter:description" content="2 ou 4 palavras ao mesmo tempo.">
+<meta name="twitter:image" content="https://termo.landlabs.com.br/og-image.png">
+
+<meta name="theme-color" content="#06060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Azeret+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" data-screen-label="03 Dueto Header">
+  <div class="header-left">
+    <a href="index.html" class="btn btn-icon" aria-label="Voltar ao menu">←</a>
+  </div>
+  <div class="header-title" id="header-title">DUETO<span>.</span></div>
+  <div class="header-right">
+    <span class="header-info" id="header-info"></span>
+    <button class="btn btn-icon" type="button" onclick="TERMO.showTutorial('dueto')" aria-label="Como jogar">?</button>
+  </div>
+</header>
+
+<main class="main-content" data-screen-label="03 Dueto">
+
+  <div class="game-toolbar" role="tablist" aria-label="Selecionar modo">
+    <button class="tab-pill active" role="tab" type="button" onclick="DUETO.setMode(2, this)">
+      <span class="tab-emoji" aria-hidden="true">🟦🟦</span> Dueto
+    </button>
+    <button class="tab-pill" role="tab" type="button" onclick="DUETO.setMode(4, this)">
+      <span class="tab-emoji" aria-hidden="true">🟦🟦🟦🟦</span> Quarteto
+    </button>
+  </div>
+
+  <div class="att-hud">
+    <span id="att-cur">0</span> / <span id="att-max">7</span> tentativas
+  </div>
+
+  <div style="height:14px;"></div>
+
+  <div class="multi-boards is-dueto" id="multi-boards" aria-live="polite"></div>
+
+  <div class="keyboard" id="keyboard" aria-label="Teclado virtual"></div>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/core.js"></script>
+<script src="js/dueto.js"></script>
+
+</body>
+</html>

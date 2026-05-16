@@ -1,0 +1,154 @@
+{
+  "dueto": {
+    "title": "Como Jogar Dueto / Quarteto",
+    "icon": "🟩🟨",
+    "intro": "No Dueto, voce tenta adivinhar 2 palavras ao mesmo tempo. No Quarteto, sao 4 palavras simultaneas. Cada chute conta para todos os tabuleiros de uma vez!",
+    "rules": [
+      {
+        "icon": "⌨️",
+        "title": "Digite uma palavra",
+        "text": "Escreva uma palavra de 5 letras e pressione ENTER para enviar o chute para todos os tabuleiros simultaneamente."
+      },
+      {
+        "icon": "🟩",
+        "title": "Verde = Letra correta",
+        "text": "A letra esta na palavra e na posicao certa. Isso vale apenas para aquele tabuleiro especifico."
+      },
+      {
+        "icon": "🟨",
+        "title": "Amarelo = Letra presente",
+        "text": "A letra existe na palavra, mas esta em outra posicao. Cada tabuleiro calcula isso de forma independente."
+      },
+      {
+        "icon": "⬛",
+        "title": "Cinza = Letra ausente",
+        "text": "A letra nao existe nessa palavra. Uma letra pode ser verde num tabuleiro e cinza no outro!"
+      },
+      {
+        "icon": "🔒",
+        "title": "Tabuleiro travado",
+        "text": "Quando voce acerta a palavra de um tabuleiro, ele trava (fica marcado com ✓) e nao muda mais. Continue tentando nos outros."
+      },
+      {
+        "icon": "🎯",
+        "title": "Tentativas extras",
+        "text": "Dueto: 7 tentativas. Quarteto: 9 tentativas. Voce precisa acertar todas as palavras dentro do limite!"
+      }
+    ],
+    "tip": "Dica: Comece com palavras que contenham letras comuns como A, E, R, S, T para revelar o maximo de informacao de uma vez."
+  },
+  "reverso": {
+    "title": "Como Jogar Reverso",
+    "icon": "🔍",
+    "intro": "No modo Reverso, voce NAO digita palavras. Em vez disso, voce analisa um tabuleiro ja preenchido com cores (sem letras) e descobre qual palavra foi usada como chute.",
+    "rules": [
+      {
+        "icon": "🎨",
+        "title": "Analise o padrao de cores",
+        "text": "O tabuleiro mostra varios chutes com suas respectivas cores, mas SEM as letras. Seu trabalho e deduzir a palavra secreta."
+      },
+      {
+        "icon": "🧩",
+        "title": "Use logica e deducao",
+        "text": "Com base nos padroes de verde, amarelo e cinza, pense: qual palavra poderia ter gerado esse resultado?"
+      },
+      {
+        "icon": "🖱️",
+        "title": "Clique na resposta",
+        "text": "Uma lista de palavras candidatas aparece na tela. Clique na palavra que voce acredita ser a resposta correta."
+      },
+      {
+        "icon": "❤️",
+        "title": "Sistema de vidas",
+        "text": "Voce tem 3 vidas por rodada. Cada erro elimina uma vida. Se perder todas, a rodada termina e a pontuacao acumulada vai para o modal."
+      },
+      {
+        "icon": "⭐",
+        "title": "Pontuacao",
+        "text": "Cada acerto da 10 pontos base, mais 5 pontos por vida restante. Acerte na primeira tentativa para o maximo de pontos!"
+      },
+      {
+        "icon": "📈",
+        "title": "Progressao de fases",
+        "text": "Cada acerto avanca para a proxima fase. As fases ficam progressivamente mais desafiadoras com mais chutes para analisar."
+      }
+    ],
+    "tip": "Dica: Comece pelos quadros verdes. Se uma posicao e verde, voce sabe exatamente qual letra esta ali. Use isso para eliminar candidatas."
+  },
+  "blitz": {
+    "title": "Como Jogar Blitz",
+    "icon": "⚡",
+    "intro": "O Blitz e o modo de velocidade maxima! Voce tem 60 segundos para adivinhar o maior numero possivel de palavras. Cada acerto adiciona tempo ao relogio!",
+    "rules": [
+      {
+        "icon": "⏱️",
+        "title": "60 segundos iniciais",
+        "text": "O cronometro comeca ao digitar a primeira letra. Voce tem 60 segundos para comecar. O tempo maximo possivel e 90 segundos."
+      },
+      {
+        "icon": "🎯",
+        "title": "Acerte e ganhe tempo",
+        "text": "Cada palavra acertada adiciona tempo ao relogio: +10 segundos base, mais bonus de combo. Seja rapido e preciso!"
+      },
+      {
+        "icon": "🔥",
+        "title": "Sistema de Combo",
+        "text": "Cada palavra consecutiva acertada aumenta seu multiplicador de combo. Combo 1x da +12s, Combo 2x da +14s, etc."
+      },
+      {
+        "icon": "⏭️",
+        "title": "Pulando palavras",
+        "text": "Se usar todas as 6 tentativas numa palavra sem acertar, o jogo automaticamente avanca para uma nova palavra, mas voce perde o combo."
+      },
+      {
+        "icon": "📊",
+        "title": "Pontuacao",
+        "text": "100 pontos por palavra acertada, mais 10 pontos por nivel de combo. Acertos rapidos em sequencia fazem sua pontuacao disparar!"
+      },
+      {
+        "icon": "🏆",
+        "title": "Recorde salvo",
+        "text": "Sua maior pontuacao fica salva no navegador. Tente superar seu proprio recorde a cada partida!"
+      }
+    ],
+    "tip": "Dica: Nao gaste muitas tentativas numa unica palavra. Se estiver travado, tente palavras mais comuns. Manter o combo vale mais do que resolver qualquer palavra isolada."
+  },
+  "tematico": {
+    "title": "Como Jogar Tematico",
+    "icon": "🎯",
+    "intro": "O modo Tematico usa as mesmas regras do Termo classico, mas o vocabulario e restrito a um tema especifico. Escolha um tema e descubra a palavra dentro de 6 tentativas!",
+    "rules": [
+      {
+        "icon": "🗂️",
+        "title": "Escolha um tema",
+        "text": "Selecione entre Animais, Paises, Frutas ou Tech. Cada tema tem seu proprio vocabulario curado com palavras de 5 letras."
+      },
+      {
+        "icon": "✅",
+        "title": "Chutes validados por tema",
+        "text": "Apenas palavras do tema selecionado sao aceitas como chute valido. Voce nao pode usar palavras comuns para testar letras!"
+      },
+      {
+        "icon": "🟩",
+        "title": "Cores funcionam igual",
+        "text": "Verde = letra certa na posicao certa. Amarelo = letra existe mas em outra posicao. Cinza = letra nao existe na palavra."
+      },
+      {
+        "icon": "💡",
+        "title": "Sistema de dicas",
+        "text": "Clique no botao de dica para receber uma descricao da palavra secreta. Cuidado: usar a dica conta como uma tentativa!"
+      },
+      {
+        "icon": "🔄",
+        "title": "Troca de tema",
+        "text": "Voce pode trocar o tema a qualquer momento. Ao trocar, uma nova partida comeca automaticamente com uma nova palavra do tema escolhido."
+      },
+      {
+        "icon": "🏅",
+        "title": "Objetivo",
+        "text": "Adivinhe a palavra dentro de 6 tentativas. Se errar todas, o jogo revela a resposta e voce pode comecar de novo."
+      }
+    ],
+    "tip": "Dica: No tema Tech, lembre que muitas palavras sao em ingles! No tema Animais, pense nos nomes cientificos e populares. Use a dica com sabedoria."
+  }
+}

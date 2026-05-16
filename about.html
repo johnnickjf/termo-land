@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Sobre · TERMO LAND</title>
+<meta name="description" content="Sobre o TERMO LAND — projeto open-source de jogo de palavras em português brasileiro, com 8.611 palavras e 4 modos de jogo. Criado por Johnnick F. Landim.">
+<meta name="keywords" content="termo, wordle português, jogo de palavras, TERMO LAND">
+<link rel="canonical" href="https://termo.landlabs.com.br/about.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://termo.landlabs.com.br/about.html">
+<meta property="og:title" content="Sobre · TERMO LAND">
+<meta property="og:description" content="Conheça o projeto TERMO LAND: jogo de palavras brasileiro, open-source, no navegador.">
+<meta property="og:image" content="https://termo.landlabs.com.br/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TERMO LAND">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sobre · TERMO LAND">
+<meta name="twitter:description" content="O projeto, o algoritmo e o criador.">
+<meta name="twitter:image" content="https://termo.landlabs.com.br/og-image.png">
+
+<meta name="theme-color" content="#06060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Azeret+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-left">
+    <a href="index.html" class="btn btn-icon" aria-label="Voltar ao menu">←</a>
+  </div>
+  <div class="header-title">SOBRE<span>.</span></div>
+  <div class="header-right">
+    <a href="index.html" class="btn btn-ghost" style="padding:8px 14px;font-size:12px;">Menu</a>
+  </div>
+</header>
+
+<main class="main-content" data-screen-label="02 About">
+  <div class="about-wrap">
+
+    <section class="about-hero">
+      <span class="about-eyebrow">O jogo de palavras do Brasil</span>
+      <h1>TERMO <span class="dot">.</span> LAND</h1>
+    </section>
+
+    <section class="about-section">
+      <h2>O Projeto</h2>
+      <p>TERMO LAND é um jogo de palavras feito em português brasileiro, totalmente no navegador, sem instalação, sem login e sem rastreio. Roda em qualquer celular, tablet ou desktop.</p>
+      <p>O dicionário foi curado a mão e contém <strong>8.611 palavras</strong> de 5 letras — todas em maiúsculas e sem acentos, removidos nomes próprios, siglas e numerais romanos.</p>
+    </section>
+
+    <section class="about-section">
+      <h2>Modos de Jogo</h2>
+      <ul class="about-modes-list">
+        <li>
+          <div class="li-icon" aria-hidden="true">🟦</div>
+          <div>
+            <div class="li-name">Dueto</div>
+            <div class="li-desc">2 ou 4 palavras simultâneas. Cada chute conta para todos os tabuleiros.</div>
+          </div>
+        </li>
+        <li>
+          <div class="li-icon" aria-hidden="true">🔄</div>
+          <div>
+            <div class="li-name">Reverso</div>
+            <div class="li-desc">Olha as cores, deduza a palavra. Sem digitar — só raciocinar.</div>
+          </div>
+        </li>
+        <li>
+          <div class="li-icon" aria-hidden="true">⚡</div>
+          <div>
+            <div class="li-name">Blitz</div>
+            <div class="li-desc">60 segundos pra começar, combos pra ganhar tempo. Velocidade pura.</div>
+          </div>
+        </li>
+        <li>
+          <div class="li-icon" aria-hidden="true">🎯</div>
+          <div>
+            <div class="li-name">Temático</div>
+            <div class="li-desc">Animais, países, frutas ou tech. Vocabulário restrito ao tema.</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2>Como Funciona</h2>
+      <p>A cada chute, as cinco letras recebem uma cor — verde, amarelo ou cinza — que conta o que existe na palavra secreta.</p>
+      <div class="about-colors">
+        <div class="about-color-card">
+          <div class="demo-tile" style="background:var(--correct);color:#03200e;border-color:var(--correct);">A</div>
+          <div class="label">Posição certa</div>
+        </div>
+        <div class="about-color-card">
+          <div class="demo-tile" style="background:var(--present);color:#2d1a00;border-color:var(--present);">B</div>
+          <div class="label">Existe, outra posição</div>
+        </div>
+        <div class="about-color-card">
+          <div class="demo-tile" style="background:var(--bg4);color:var(--absent-fg);border-color:transparent;">C</div>
+          <div class="label">Não está na palavra</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>O Algoritmo</h2>
+      <div class="about-steps">
+        <div class="about-step">
+          <div class="num">1</div>
+          <div>
+            <div class="h">Passo 1 — Acertos exatos</div>
+            <div class="t">Comparamos letra por letra. Toda letra na posição certa vira verde e sai do pool.</div>
+          </div>
+        </div>
+        <div class="about-step">
+          <div class="num">2</div>
+          <div>
+            <div class="h">Passo 2 — Presentes</div>
+            <div class="t">Para cada letra restante, se ela ainda está no pool da palavra secreta, vira amarelo e consome aquela aparição.</div>
+          </div>
+        </div>
+        <div class="about-step">
+          <div class="num">3</div>
+          <div>
+            <div class="h">Passo 3 — Ausentes</div>
+            <div class="t">O que sobrou vira cinza. Esse passo duplo garante que letras repetidas sejam contadas corretamente.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>O Criador</h2>
+      <div class="about-creator-card">
+        <div class="avatar" aria-hidden="true">JL</div>
+        <div>
+          <div class="name">Johnnick F. Landim</div>
+          <div class="role">Idealizador · Desenvolvedor</div>
+        </div>
+        <a href="https://links.johnnick.com.br/" target="_blank" rel="noopener">links →</a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const f = document.getElementById("site-footer");
+    if (f) f.innerHTML =
+      '<p>Feito com <span aria-label="amor" style="color:#ff4e6a;">♥</span> por ' +
+      '<a href="https://links.johnnick.com.br/" target="_blank" rel="noopener">Johnnick F. Landim</a></p>';
+  });
+</script>
+
+</body>
+</html>

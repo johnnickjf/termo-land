@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Temático · TERMO LAND</title>
+<meta name="description" content="Modo Temático do TERMO LAND: descubra palavras dentro de temas curados — animais, países, frutas, tecnologia. Jogo de palavras temático em português.">
+<meta name="keywords" content="termo, wordle português, jogo de palavras, TERMO LAND, temático, categorias">
+<link rel="canonical" href="https://termo.landlabs.com.br/tematico.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://termo.landlabs.com.br/tematico.html">
+<meta property="og:title" content="Temático · TERMO LAND">
+<meta property="og:description" content="Animais, países, frutas, tech. Escolha um tema e jogue.">
+<meta property="og:image" content="https://termo.landlabs.com.br/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TERMO LAND">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Temático · TERMO LAND">
+<meta name="twitter:description" content="Animais, países, frutas, tech.">
+<meta name="twitter:image" content="https://termo.landlabs.com.br/og-image.png">
+
+<meta name="theme-color" content="#06060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Azeret+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" data-screen-label="06 Tematico Header">
+  <div class="header-left">
+    <a href="index.html" class="btn btn-icon" aria-label="Voltar ao menu">←</a>
+  </div>
+  <div class="header-title">TEMÁTICO<span>.</span></div>
+  <div class="header-right">
+    <span class="header-info" id="header-info"></span>
+    <button class="btn btn-icon" type="button" onclick="TERMO.showTutorial('tematico')" aria-label="Como jogar">?</button>
+  </div>
+</header>
+
+<main class="main-content" data-screen-label="06 Tematico">
+
+  <div class="game-toolbar" role="tablist" aria-label="Selecionar tema">
+    <button class="tab-pill active" role="tab" type="button" data-theme="animais" onclick="TEMATICO.setTheme('animais', this)">
+      <span class="tab-emoji" aria-hidden="true">🦁</span> Animais
+    </button>
+    <button class="tab-pill" role="tab" type="button" data-theme="paises" onclick="TEMATICO.setTheme('paises', this)">
+      <span class="tab-emoji" aria-hidden="true">🌍</span> Países
+    </button>
+    <button class="tab-pill" role="tab" type="button" data-theme="frutas" onclick="TEMATICO.setTheme('frutas', this)">
+      <span class="tab-emoji" aria-hidden="true">🍎</span> Frutas
+    </button>
+    <button class="tab-pill" role="tab" type="button" data-theme="tech" onclick="TEMATICO.setTheme('tech', this)">
+      <span class="tab-emoji" aria-hidden="true">💻</span> Tech
+    </button>
+  </div>
+
+  <div class="theme-banner" id="theme-banner">
+    Tema atual: <strong id="theme-name">Animais</strong>
+    <span class="theme-count" id="theme-count"></span>
+  </div>
+
+  <div class="att-hud">
+    <span id="att-cur">0</span> / 6 tentativas
+  </div>
+
+  <div style="height:14px;"></div>
+
+  <div class="grid" id="tema-grid" aria-label="Tabuleiro temático"></div>
+
+  <div class="hint-wrap">
+    <button class="btn btn-secondary" id="hint-btn" type="button" onclick="TEMATICO.useHint()" style="margin-top:10px;font-size:12px;padding:8px 14px;">
+      💡 Pedir dica (-1 tentativa)
+    </button>
+    <div class="hint-display" id="hint-display" style="display:none;"></div>
+  </div>
+
+  <div class="keyboard" id="keyboard" aria-label="Teclado virtual"></div>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/core.js"></script>
+<script src="js/tematico.js"></script>
+
+</body>
+</html>
